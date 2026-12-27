@@ -393,7 +393,7 @@ dependencies = [
  "encoding_rs",
  "flate2",
  "flume",
- "hashbrown 0.16.1",
+ "hashbrown 0.17.1",
  "ignore",
  "image",
  "jiff",
