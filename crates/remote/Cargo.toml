@@ -23,7 +23,7 @@ encoding_rs.workspace = true
 russh = { version = "0.65", default-features = false, features = ["ring", "flate2", "rsa"] }
 ring = "0.17"
 num-bigint = "0.5"
-russh-sftp = "3"
+russh-sftp = "4"
 # FTPS (explicit TLS, `ftp.rs`): rustls with the ring provider russh already brings, verified
 # against the Mozilla root store (webpki-roots, already in the lock file through ureq).
 rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
